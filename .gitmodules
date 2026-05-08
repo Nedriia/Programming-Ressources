@@ -1,0 +1,3 @@
+[submodule "Emulation/pandocs"]
+	path = Emulation/pandocs
+	url = https://github.com/gbdev/pandocs.git
